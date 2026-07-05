@@ -1,0 +1,10 @@
+node_modules
+dist
+.git
+.agents
+.npm-cache
+.vite
+.env
+.env.local
+coverage
+*.tsbuildinfo
