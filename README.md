@@ -2,6 +2,10 @@
 
 Single-page product catalog built for the Frontend Akademija entry task. The app uses React, TypeScript, Vite, React Router, Vitest, and the DummyJSON API.
 
+## Live Demo
+
+https://solution-flax.vercel.app
+
 ## Features
 
 - Product list with image, title, price, rating, category, and shortened description
